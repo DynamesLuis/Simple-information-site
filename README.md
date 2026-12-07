@@ -23,6 +23,3 @@ my-project/
 ├── package.json
 └── .gitignore
 ```
-
-
-3. Install

@@ -24,18 +24,5 @@ my-project/
 └── .gitignore
 ```
 
-## Getting Started
-
-1. Clone this repository:
-
-   ```bash
-   git clone <repository-url>
-   ```
-
-2. Navigate to the project directory:
-
-   ```bash
-   cd my-project
-   ```
 
 3. Install
